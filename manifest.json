@@ -1,0 +1,9 @@
+{
+	"id": "ru-dates",
+	"name": "RU Dates",
+	"version": "1.0.0",
+	"minAppVersion": "1.0.0",
+	"description": "Распознаёт русскоязычные временные выражения и предлагает заменить их на wiki-ссылки с датами.",
+	"author": "TimChan",
+	"isDesktopOnly": false
+}

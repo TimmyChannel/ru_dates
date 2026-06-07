@@ -1,0 +1,11 @@
+{
+  "enableDays": true,
+  "enableWeeks": true,
+  "enableMonths": true,
+  "enableYears": true,
+  "weekStartsMonday": true,
+  "dateFormat": "YYYY-MM-DD",
+  "monthFormat": "YYYY-MM",
+  "weekFormat": "YYYY-WW",
+  "yearFormat": "YYYY"
+}
